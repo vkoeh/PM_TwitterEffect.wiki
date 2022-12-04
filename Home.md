@@ -1,6 +1,32 @@
 
 # The Twitter Effect
 
-## Abstract
-Predicting the results of elections is an area which has due to its advantages for political parties generated considerable interest in political research as well as computer science. This has been, at least from a methodological perspective, primarily an economic topic and outside of the scope of digital humanities research. This project aims to fill this gap between political sciences and digital humanities by using digital humanities methods to investigate the extent to which these methods can be used to predict election results. The project will use the Austrian presidential elections in 2016 and 2022 as a case study, examining data collected from the social media platform Twitter and comparing them to election data provided by Cambridge Analytics. The main aim of the project is to investigate how well digital humanities methods can be used to accurately predict election results. Sentiment Analysis and Topic Modelling have been chosen as methods to gain the relevant data from Twitter. Due to the complex nature of social media platforms, especially Twitter (trolls, sarcasm, influence of blue checkmarks) this examination could become tricky, however the answers could provide a different perspective that would also highlight the limitations and scope of digital humanities methods. In the end the project will reflect on the results obtained through these digital humanities methods and their accuracy/use for predicting the Austrian presidential elections.
+# Projektbeschreibung
 
+## Projektdefinition
+Soziale Medien werden oft als Mittel zur Meinungsäußerung genutzt. Ob durch einen Post auf Facebook, eine Story auf Instagram oder einen Tweet auf Twitter, Menschen wollen ihre Meinung zu Themen und Dingen teilen und ausdrücken. Die Analyse von Social-Media-Daten gewinnt daher insbesondere in den Sozial-, Kultur- und Politikwissenschaften zunehmend an Bedeutung, da sie zur Reflexion der öffentlichen Meinung genutzt werden kann. Gerade vor anstehenden Wahlen sind Beiträge auf Social-Media-Plattformen von besonderem Interesse, da sie die öffentliche Meinung eines bestimmten Personenkreises wiedergeben. Jedoch ist die genaue Vorhersage von Wahlergebnissen hauptsächlich der Fokus von Politikwissenschaften, wobei große Unternehmen mit politischen Parteien zusammenarbeiten, um Wahlen erforgreich vorhersagen zu können.
+Das Twitter-Effect Projekt zielt darauf ab, die Lücke zwischen Politikissenschaften und digitalen Geisteswissenschaften zu schließen. Dabei steht die Vorhersage von Wahlergebnissen der Österreichischen Präsidentschaftswahlen mittels der Social Media Platform Twitter im Mittelpunkt der Untersuchung. Da dieses Thema, zumindest aus methodologischer Sicht, primär ein ökonomisches Thema ist und außerhalb des Rahmens der Digital Humanities liegt, wird im diesem Projekt untersucht, inwieweit Methoden aus den digitalen Geisteswissenschaften eingesetzt werden können, um Wahlergebnisse vorherzusagen. Dabei werden Aussagen auf Twitter untersucht und mit Daten, die von Cambridge Analytics zur Verfügung gestellt wurden, verglichen. 
+
+## Projektziele
+Das Hauptziel unseres Projekts ist es zu analysieren, wie Methoden der Digitalen Geisteswissenschaften eingesetzt werden können, um Wahlergebnisse der österreichischen Präsidentschaftswahlen 2016 und 2022 vorherzusagen, und wie weit uns diese Methoden tatsächlich bringen können.
+Neben den Zielen lassen sich folgende Forschungsfragen formulieren:
+* Können Methoden aus den digitalen Geisteswissenschaften die Ergebnisse der österreichischen Bundespräsidentschaftswahl genau vorhersagen?
+* Welche Methoden ist am besten geeignet, um den Wahlausgang zu prognostizieren?
+* Wo liegen die Grenzen der einzelnen Methoden?
+
+## Projektorganisation
+Das Projekt wird grundsätzlich in kleinere Teilprojekte unterteilt, wobei sich die Teammitglieder unter Leitung der Projektmanagerin selbst organisieren. Die Kommunikation innerhalb des Projektteams basiert hauptsächlich auf Präsenz-Meetings (wenn nicht möglich Online auf Zoom) und Kommunikation mittels der Platform Matrix. Für die Organisation des Projekts wird Github benutzt. 
+
+## Situationsanalyse
+
+## Definition der Rollen des Projektteams
+_Karl-Franzens-Universität Graz, Institut Zentrum für Informationsmodellierung_
+* Sarah Schöngruber: Project Manager
+* Theresa Csuk: Data Scientist
+* Viktoria Köhnlein: Web-Development
+* Ines Lesjak: Political Sociologist
+
+## Kontakte, externe Akteure
+
+## Wissenschaftlicher Mehrwert & Zielgruppen
+Das Projekt leistet einen wesentlichen Beitrag zur Digital-Humanities-Forschung. Das Projekt wird die Genauigkeit und Effizienz digital-geisteswissenschaftlicher Methoden untersuchen, um Fragen aus dem Bereich von Politikwissenschaften zu beantworten. Das Projekt zielt ebenfalls auf die Aspekte der Wiederverwendbarkeit und Open-Source ab, damit die Untersuchungen und Algorithmen, die innerhalb des Projektes geführt und entwickelt werden auch anderen Forscher*innen zur Beantwortung ihrer eigenen Forschungsfragen zur Verfügung stehen.
