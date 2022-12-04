@@ -30,3 +30,15 @@ _Karl-Franzens-Universität Graz, Institut Zentrum für Informationsmodellierung
 
 ## Wissenschaftlicher Mehrwert & Zielgruppen
 Das Projekt leistet einen wesentlichen Beitrag zur Digital-Humanities-Forschung. Das Projekt wird die Genauigkeit und Effizienz digital-geisteswissenschaftlicher Methoden untersuchen, um Fragen aus dem Bereich von Politikwissenschaften zu beantworten. Das Projekt zielt ebenfalls auf die Aspekte der Wiederverwendbarkeit und Open-Source ab, damit die Untersuchungen und Algorithmen, die innerhalb des Projektes geführt und entwickelt werden auch anderen Forscher*innen zur Beantwortung ihrer eigenen Forschungsfragen zur Verfügung stehen.
+
+# Anhang
+## Literatur
+1.     Metaxas, Panagiotis T., und Mustafaraj, Eni. “Social Media and the Elections”. In: Science 338(6106): 2019, 472-493.
+2.     Kokil, Jaidka et al. “Predicting elections from social media: a three-country, three-method comparative study”. In: Asian Journal of Communication 29(3): 2019, 252-273.
+3.     Lehmbruch, Gerhard. "Proporzdemokratie: Politisches System und politische Kultur in der Schweiz und in Österreich." Verhandlungsdemokratie. VS Verlag für Sozialwissenschaften, 2003. 16-58.
+4.     Pelinka, Anton. "Das politische System Österreichs." Die politischen Systeme Westeuropas. VS Verlag für Sozialwissenschaften, Wiesbaden, 2004. 521-552.
+5.     Brito, Kellyton Dos Santos, Rogério Luiz Cardoso Silva Filho, and Paulo Jorge Leitão Adeodato. "A systematic review of predicting elections based on social media data: research challenges and future directions." IEEE Transactions on Computational Social Systems 8.4 (2021): 819-843.
+6.     Kalampokis, Evangelos, Efthimios Tambouris, and Konstantinos Tarabanis. "Understanding the predictive power of social media." Internet Research (2013).
+7.     Vilares, David, and Miguel A. Alonso. "A review on political analysis and social media." Procesamiento del lenguaje natural 56 (2016): 13-23.
+
+
